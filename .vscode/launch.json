@@ -1,0 +1,31 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "AoC: solve",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "aoc.cli",
+      "args": ["solve", "${input:day}"],
+      "cwd": "${workspaceFolder}",
+      "justMyCode": true
+    },
+    {
+      "name": "AoC: solve (example)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "aoc.cli",
+      "args": ["solve", "${input:day}", "-e"],
+      "cwd": "${workspaceFolder}",
+      "justMyCode": true
+    }
+  ],
+  "inputs": [
+    {
+      "id": "day",
+      "type": "promptString",
+      "description": "What day?",
+      "default": "1"
+    }
+  ]
+}
