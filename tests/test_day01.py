@@ -9,8 +9,8 @@ DAY = 1
 @pytest.mark.parametrize(
     ("part", "solve", "expected"),
     [
-        (1, day01.part1, None),
-        (2, day01.part2, None),
+        (1, day01.part1, 57 * 43 * 76),  # 186276
+        (2, day01.part2, 78 * 45 * 55),  # 193050
     ],
 )
 def test_example(part, solve, expected):
